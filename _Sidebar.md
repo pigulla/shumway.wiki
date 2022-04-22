@@ -1,7 +1,6 @@
 ### [Overview](overview)
 
 ### Handlers
-
 - [MAP](handler-map)
 - [PASS_THROUGH](handler-pass-through)
 - [SIDE_EFFECT](handler-side-effect)
