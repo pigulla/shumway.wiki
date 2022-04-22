@@ -2,7 +2,7 @@
 
 ### Handlers
 
-- [[MAP|handler-map.md]]
+- [MAP](handler-map.md)
 - [PASS_THROUGH](handler-pass-through.md)
 - [SIDE_EFFECT](handler-side-effect.md)
 - [TAP](handler-tap.md)
