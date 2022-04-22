@@ -1,18 +1,18 @@
-### [Overview](overview.md)
+### [Overview](overview)
 
 ### Handlers
 
 - [MAP](handler-map)
-- [PASS_THROUGH](handler-pass-through.md)
-- [SIDE_EFFECT](handler-side-effect.md)
-- [TAP](handler-tap.md)
-- [RECOVER](handler-recover.md)
+- [PASS_THROUGH](handler-pass-through)
+- [SIDE_EFFECT](handler-side-effect)
+- [TAP](handler-tap)
+- [RECOVER](handler-recover)
 
 ### Techniques
-- [Reusable Handlers](reusable-handlers.md)
-- [Debugging](debugging.md)
+- [Reusable Handlers](reusable-handlers)
+- [Debugging](debugging)
 
 ### Help
-- [Dos and Dont's](dos-and-donts.md)
-- [Exceptions in user-defined functions](exceptions-in-user-defined-functions.md)
-- [FAQ](faq.md)
+- [Dos and Dont's](dos-and-donts)
+- [Exceptions in user-defined functions](exceptions-in-user-defined-functions)
+- [FAQ](faq)
