@@ -1,4 +1,4 @@
-# Exceptions in used-defined functions
+# Exceptions in user-defined functions
 
 ## Exceptions in callbacks
 

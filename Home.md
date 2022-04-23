@@ -41,7 +41,7 @@ class Foo {
             action: HandlerAction.MAP,
             scope: HttpClientError,
             predicate: error => (error as HTTPError).statusCode === 404,
-            callback: (_error, id) => new DeviceNotFoundError(id),
+            callback: (_error, id) => new FooNotFoundError(id),
         }, {
             action: HandlerAction.MAP,
             scope: HttpClientError,
